@@ -12,7 +12,7 @@ The diagram below explains the architecture in detail.
 
 - Using an endpoint from the Drupal website that provides data in HTTP/JSON forms, make it easy to share .
 
-#### <a name="_hvwqiasrn2f"></a>Headless Drupal Architecture
+#### <a name="_hvwqiasrn2f"></a>Headless architecture
 
 Headless Drupal is an approach to building Drupal websites, in which Drupal serves as the backend content repository. The front end is built in different technologies and communicates with Drupal via an API.
 
