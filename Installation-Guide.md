@@ -1,4 +1,3 @@
-### <a name="_c9pn5iltppb"></a>Installation Guide
 #### <a name="_30j0zll"></a>Objective
 This document details the installation of the Bebbo CMS framework in a new environment. It is a semi-automated process, where components and features will be included in the package by default and content/data has to be added manually through the Drupal interfaces.
 #### <a name="_1fob9te"></a>Prerequisites
