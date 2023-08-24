@@ -3,48 +3,6 @@ Welcome to Bebbo’s content management system (CMS) documentation.
 
 Bebbo is a mobile app developed by UNICEF with an aim to guide parents throughout the development of children up to 6 years of age. Contents of the app in various languages are managed through a CMS that serves the content with APIs. This documentation provides technical and functional details of the CMS. 
 
-#### <a name="_tyjcwt"></a>Install Bebbo CMS
-
-The procedures below describe the steps involved in installing the framework following Drupal.
-
-Download Bebo App profile from [drive link ](https://drive.google.com/drive/folders/1nwyIAqjW3k7dtmtc_q12DDJx9blVEgzu)
-
-1. Unzip bebbo\_app\_profile into “profiles” folder as shown below:
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 006](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/1aa2cc60-6076-4897-ac09-154aab5b03cd)
-
-2. Make sure both Apache and MySQL are started in the XAMPP tool. Click the Admin button of MySQL as shown below. 
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 007](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/4f333da1-c0bd-4a10-9c7b-b7c164fb7de7)
-
-3. It should open <http://localhost/phpmyadmin> page. Create new database called bebbo.
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 008](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/eaab2d0b-3ca2-4a88-8df8-c57c2223cabb)
-
-4. Please go to <http://localhost/bebbo/web>.
-
-   Select the  'Bebbo App Framework V1.0' from the installation screen.
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 009](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/b0d3e645-c314-4008-8ee4-f416438953eb)
-
-5. Enter the database configuration details and then click on the 'Save and continue' button.
-
-   In our example: Database name: bebbo, username: root, password is empty.
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 010](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/612ffb8f-ca73-4dfd-8fed-0c89b0f3fb72)
-
-6. Then Provide the basic site details like site name , time zone and admin credentials
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 011](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/d30c0e8d-b8bc-440c-bef1-dafe8a19f520)
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 012](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/6aa129d1-6701-4ed3-ad73-31c67b641f96)
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 013](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/c6dd73ed-c93e-48b4-b3ba-fcdfed34c246)
-
-7. After successful installation, users will be redirected to the home page of the new installation.
-
-   ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 014](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/d771e2ea-86f2-438b-b878-f099753ed896)
-
 #### <a name="_pg4rz98mp2o6"></a>Menu Creation
 
 After the profile installation, the menu mentioned in the below table has to be added.
