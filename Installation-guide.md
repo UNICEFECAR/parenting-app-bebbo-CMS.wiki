@@ -44,7 +44,7 @@ This section details the installation of the prerequisites.
 
    For example go to C:\xampp\htdocs and run below command in CMD: 
 
-   composer create-project drupal/recommended-project: 8.9.14 bebbo
+   composer create-project drupal/recommended-project: 9.5.10 bebbo
 
    Click ‘y’ to continue installation. 
 
