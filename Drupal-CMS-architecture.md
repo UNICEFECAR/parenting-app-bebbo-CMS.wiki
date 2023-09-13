@@ -26,5 +26,5 @@ Technology stack and versions used to build the application. (Upgrades pending)
 |<p>**Acquia cloud** </p><p>Cloud Platform is a Drupal-tuned application lifecycle management suite with a complete infrastructure to support Drupal deployment workflow processes from development and staging through to production.</p>|
 |<p>**CDN**</p><p>Integrated CMS with CDN the APIs and static assets to be cached in the CDN.</p><p>This API, which provides JSON-formatted content, is comparable to an RSS feed in that it is accessible to the general public.  As long as the content is open source and accessible to anyone, there is no risk in making API public. </p>|
 |<p>**Git version control**</p><p></p><p>Git version control will be used on the application code, and all commits will be preserved in a special repository that other UNICEF members can access. </p>|
-|**MySQL**  |
-|**PHP**|
+|**MySQL 5.7**  |
+|**PHP 8.1**|
