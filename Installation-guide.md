@@ -8,8 +8,8 @@ The CMS framework requires the following prerequisites:
    1) For Windows users: [xampp](https://www.apachefriends.org/download.html) or [wamp](https://www.wampserver.com/en/download-wampserver-64bits/) 
    1) For Linux users: [lamp](https://bitnami.com/stack/lamp/installer) or [xampp](https://www.apachefriends.org/download.html) 
    1) Latest Tool used : [wsl](https://docs.lando.dev/guides/setup-lando-on-windows-with-wsl-2.html)
-1) Composer 2.5.8
-1) Drush 10.6.2
+1) Composer v2.5.8
+1) Drush v10.6.2
 1) Drupal 9.5
 1) CKEDITOR library
 1) Minimum 500 MB empty space is required.
