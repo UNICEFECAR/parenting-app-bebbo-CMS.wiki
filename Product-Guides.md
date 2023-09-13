@@ -216,7 +216,6 @@ Requirements:
 |3|Admin Toolbar Search (admin\_toolbar\_search)|Administration|Contrib|Enabled|3\.0.1|
 |4|Admin Toolbar Extra Tools (admin\_toolbar\_tools)|Administration|Contrib|Enabled|3\.0.1|
 |5|Allowed Languages (allowed\_languages)|Custom|Contrib|Enabled|2\.0.0-alpha1|
-|6|CKEditor Media Embed plugin (ckeditor\_media\_embed)|CKEditor|Contrib|Enabled|8\.x-1.10|
 |7|Config Ignore (config\_ignore)|Config|Contrib|Enabled|8\.x-3.0-beta1|
 |8|Serialization (CSV) (csv\_serialization)|Web services|Contrib|Enabled|8\.x-2.0|
 |9|Date Popup (date\_popup)|Date|Contrib|Enabled|8\.x-1.1|
