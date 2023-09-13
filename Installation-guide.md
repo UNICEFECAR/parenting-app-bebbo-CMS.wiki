@@ -8,9 +8,9 @@ The CMS framework requires the following prerequisites:
    1) For Windows users: [xampp](https://www.apachefriends.org/download.html) or [wamp](https://www.wampserver.com/en/download-wampserver-64bits/) 
    1) For Linux users: [lamp](https://bitnami.com/stack/lamp/installer) or [xampp](https://www.apachefriends.org/download.html) 
    1) Latest Tool used : [wsl](https://docs.lando.dev/guides/setup-lando-on-windows-with-wsl-2.html)
-1) Composer
-1) Drush 
-1) Drupal
+1) Composer 2.5.8
+1) Drush 10.6.2
+1) Drupal 9.5
 1) CKEDITOR library
 1) Minimum 500 MB empty space is required.
 
@@ -52,7 +52,7 @@ This section details the installation of the prerequisites.
 
    ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 004](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/82e007f6-13fe-4046-86e7-1a519fa15dd1)
 
-5. Install CKEDITOR: Download the CKEDITOR library from <https://github.com/ckeditor/ckeditor4.git>.
+5. Install CKEDITOR: Download the CKEDITOR library from <https://github.com/ckeditor/ckeditor5.git>.
 
    Go to C:\xampp\htdocs\bebbo\web and make a “libraries” folder if it does not already exist. Unzip ckeditor library into libraries folder as ckeditor.
 
