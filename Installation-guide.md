@@ -17,7 +17,7 @@ The CMS framework requires the following prerequisites:
 
 This section details the installation of the prerequisites.
 
-1. Download and install XAMPP from [ ](https://www.apachefriends.org/download.html)<https://www.apachefriends.org/download.html>. Recommended version for Windows is 7.4.28. Make sure to choose the XAMPP installer based on your operating system. 
+1. Download and install XAMPP from [ ](https://www.apachefriends.org/download.html)<https://www.apachefriends.org/download.html>. Recommended version for Windows is 8.1.17. Make sure to choose the XAMPP installer based on your operating system. 
 
    Click OK to the below warning message: 
 
