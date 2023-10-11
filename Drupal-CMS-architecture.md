@@ -18,7 +18,8 @@ Headless Drupal is an approach to building Drupal websites, in which Drupal serv
 
 ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 026](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/5157ae67-0c7a-4b46-a510-9e1fe57ea9c7)
 
-![image](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/68944868/e3487c46-d6ee-4468-869b-88e73cc40aee)
+![BeboAppTechArchNew1](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/68944868/ba68fc17-fea7-4426-b12f-c2b4d9dbe407)
+
 
 #### <a name="_519y1a6nx2jx"></a>Tech stack
 Technology stack and versions used to build the application. (Upgrades pending)
