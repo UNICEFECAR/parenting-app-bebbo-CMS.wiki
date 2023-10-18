@@ -1,4 +1,4 @@
-Key decision to the below architecture was to  ease the adding & managing more countries in future and bring more flexibility in the overall editorial process.
+The key decision in the architecture was adding and managing more countries in the future and bringing more flexibility in the overall editorial process.
 
 The diagram below explains the architecture in detail.
 
