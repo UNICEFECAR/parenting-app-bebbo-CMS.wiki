@@ -4,11 +4,11 @@ The diagram below explains the architecture in detail.
 
 ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 025](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/b9bc9f5f-d486-4461-86e0-3689fab48ea6)
 
-- From a governance perspective all the countries need to be hosted in a single environment; Drupal uses Group module to separate the country specific content
+- From a governance perspective all the countries are hosted in a single environment; Drupal uses Group module to separate the country specific content
 
 - The code base and database are shared.
 
-- The APIs are accessible from a single domain URL.
+- The APIs are open and accessible from a single domain URL
 
 - Using an endpoint from the Drupal website that provides data in HTTP/JSON forms, make it easy to share .
 
