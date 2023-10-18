@@ -22,7 +22,7 @@ Headless architecture is implemented in which Drupal serves as the backend conte
 
 
 #### <a name="_519y1a6nx2jx"></a>Tech stack
-Technology stack and versions used to build the application. (Upgrades pending)
+Technology stack and versions used to build the application.
 
 |**Drupal Content Management System (9.5.10)**|
 | :- |
