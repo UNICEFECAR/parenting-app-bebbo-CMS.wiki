@@ -14,7 +14,7 @@ The diagram below explains the architecture in detail.
 
 #### <a name="_hvwqiasrn2f"></a>Headless architecture
 
-Headless Drupal is an approach to building Drupal websites, in which Drupal serves as the backend content repository. The front end is built in different technologies and communicates with Drupal via an API.
+Headless architecture is implemented in which Drupal serves as the backend content repository and the front end is built in different technologies and communicates with Drupal via APIs.
 
 ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 026](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/5157ae67-0c7a-4b46-a510-9e1fe57ea9c7)
 
