@@ -15,182 +15,170 @@ Following are the key considerations while building the APIs.
 1. APIs are cached in the CDN
 1. API Urls were constructed leveraging default views/rest API and Serialisation module.
 
-|API Name|Sponsor API|
+|API Name|Sponsor|
 | :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
+|Page on Mobile App|Loading screen|
 |Purpose|Serves country logo, sponsors logo and national partner image|
 |Query Parameters|Not applicable|
 |API URL|/api/sponsors/{countryid}: GET|
 
-|API Name|Daily Home Screen Messages API|
+|API Name|Daily Home Screen Messages|
 | :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
-|Purpose|Serves daily messages based on Language|
+|Page on Mobile App|Home screen|
+|Purpose|Serves daily motivational messages based on Language|
 |Query Parameters|Not applicable|
 |API URL|/api/daily-homescreen-messages/{langcode}: GET|
 
-|API Name|Article API|
+|API Name|Article|
 | :- | :- |
-|Page on Mobile App|Article Listing Page|
+|Page on Mobile App|Advice section|
 |Purpose|Serves List of Articles based on Language, Category, Child Age, Child Gender, Parent Gender|
 |Query Parameters|childAge, childGender, parentGender, category, pre\_populated, datetime|
 |API URL|/api/articles/{langcode}: GET|
 
-|API Name|Video Article API|
+|API Name|Video Article|
 | :- | :- |
-|Page on Mobile App|Video Article Listing Page|
-|Purpose|Serves List of Video Articles based on Language, Category, Child Age, Child Gender, Parent Gender|
+|Page on Mobile App|Advice section|
+|Purpose|Serves list of Video Articles based on Language, Category, Child Age, Child Gender, Parent Gender|
 |Query Parameters|datetime|
 |API URL|/api/video-articles/{langcode}: GET|
 
-|API Name|FAQs API|
+|API Name|FAQs|
 | :- | :- |
-|Page on Mobile App|FAQ Listing Page|
-|Purpose|Serves Categorised List of FAQs based on Language, chatbot sub category|
+|Page on Mobile App|Chatbot|
+|Purpose|Serves categorised list of FAQs based on Language|
 |Query Parameters|datetime|
 |API URL|/api/faqs{langcode}: GET|
 
-|API Name|Child Growth API (Disabled)|
+|API Name|Child Growth (Disabled)|
 | :- | :- |
 |Page on Mobile App|Child Growth page|
 |Purpose|Serves child growth information for development diary based on Language, Child Age, Growth Type, Standard Deviation, Growth Introductory|
 |Query Parameters|Not applicable|
 |API URL|/api/child-growth-data/{langcode}: GET|
 
-|API Name|Child Development API|
+|API Name|Child Development|
 | :- | :- |
 |Page on Mobile App|Child Development Page|
-|Purpose|Serves child development information for development diary based on Language, Child Age and list of milestones for each development stage.|
+|Purpose|Serves video articles and list of milestones for each development stage based on Language and Child Age |
 |Query Parameters|Not applicable|
 |API URL|/api/child-development-data/{langcode}: GET|
 
-|API Name|Milestones API|
+|API Name|Milestones|
 | :- | :- |
 |Page on Mobile App|Child Development Page|
-|Purpose|Serves list of Milestones based on the child development with Language, Child Age|
+|Purpose|Serves list of Milestones based on the child development with Language and Child Age|
 |Query Parameters|pre-populated|
 |API URL|/api/milestones/{langcode}: GET|
 
-|API Name|Basic Pages API|
+|API Name|Basic Pages|
 | :- | :- |
-|Page on Mobile App|Basic Page|
+|Page on Mobile App|links from Terms and Conditions screen and left navigation|
 |Purpose|Serves basic detail pages based on the Language|
 |Query Parameters|Not applicable|
 |API URL|/api/basic-pages/{langcode}: GET|
 
-|API Name|Vaccinations API|
+|API Name|Vaccinations|
 | :- | :- |
-|Page on Mobile App|Vaccination Page|
-|Purpose|Serves vaccination calendar information for development diary based on Language, Growth Period|
+|Page on Mobile App|Vaccination tool|
+|Purpose|Serves vaccination calendar information based on Language and Age Period for vaccination|
 |Query Parameters|Not applicable|
-|API URL|/api/vaccination-data/{langcode}: GET|
+|API URL|/api/vaccinations/{langcode}: GET|
 
-|API Name|Health Checkups API|
+|API Name|Health Checkups|
 | :- | :- |
 |Page on Mobile App|Health Checkup Page|
-|Purpose|Serves health checkups details for development diary based on Language, Growth Period|
+|Purpose|Serves health checkups details for development diary based on Language and Age Period for health check-up|
 |Query Parameters|Not applicable|
 |API URL|/api/health-checkup-data/{langcode}: GET|
 
-|API Name|Survey/Feedback/User Guide|
+|API Name|Surveys (also called Linked pages)|
 | :- | :- |
-|Page on Mobile App|Survey and Feedback Page|
-|Purpose|Serves survey or feedback or user guide details which includes third party survey link, language.|
+|Page on Mobile App|Links from left navigation and Home screen|
+|Purpose|Serves survey, feedback or user guide details which includes external links and description based on Language.|
 |Query Parameters|Not applicable|
 |API URL|/api/surveys/{langcode}: GET|
 
-|API Name|List Taxonomy Vocabularies|
+|API Name|List Taxonomy Vocabularies (Unused)|
 | :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
+|Page on Mobile App|Throughout the app|
 |Purpose|Serves vocabularies list based on language [Category, Child Age, Child Growth, Child Gender, Parent Gender, Season, Growth Introductory, Growth Type, Standard Deviation,Growth Period|
 |Query Parameters|Not applicable|
 |API URL|/api/vocabularies/{langcode}: GET|
 
 |API Name|List Taxonomy Terms for Vocabulary|
 | :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
+|Page on Mobile App|Throughout the app|
 |Purpose|Serves vocabularies term list based on language|
 |Query Parameters|Not applicable|
-|API URL|/api/taxonomies/{langcode}/{vocabulary}: GET|
+|API URL (unused)|/api/taxonomies/{langcode}/{vocabulary}: GET|
+|API URL (used)|/api/taxonomies/{langcode}/all: GET|
 
-|API Name|Child Development Pinned Articles|
+
+|API Name|Child Development Pinned Articles (unused)|
 | :- | :- |
-|Page on Mobile App|Pinned Articles API|
-|Purpose|Serves List of Articles pinned to each content of the content type Child Development based on Language|
+|Page on Mobile App|Development tool|
+|Purpose|Serves List of Articles pinned to Child Development based on Language|
 |Query Parameters|Not applicable|
-|API URL|/api/pinned-contents/{langcode}/{type}: GET (or)|
+|API URL|/api/pinned-contents/{langcode}/child_development/{ageID}: GET (or)|
 
 |API Name|Child Growth Pinned Articles|
 | :- | :- |
-|Page on Mobile App|Pinned Articles API|
-|Purpose|Serves List of Articles pinned to each content of the content type Child Growth based on Language|
+|Page on Mobile App|Child Growth tool|
+|Purpose|Serves List of Articles pinned to Child Growth based on Language|
 |Query Parameters|Not applicable|
-|API URL|/api/pinned-contents/{langcode}/{type}: GET|
+|API URL|/api/pinned-contents/{langcode}/child_growth: GET|
 
 |API Name|Vaccination Pinned Articles|
 | :- | :- |
-|Page on Mobile App|Pinned Articles API|
-|Purpose|Serves List of Articles pinned to each content of the content type Vaccination based on Language|
+|Page on Mobile App|Vaccination tool|
+|Purpose|Serves List of Articles pinned to each Vaccination based on Language|
 |Query Parameters|Not applicable|
-|API URL|/api/pinned-contents/{langcode}/{type}: GET|
+|API URL|/api/pinned-contents/{langcode}/vaccinations: GET|
 
 |API Name|Health Checkups Pinned Articles|
 | :- | :- |
-|Page on Mobile App|Pinned Articles API|
-|Purpose|Serves List of Articles pinned to each content of the content type Health Checkups based on Language|
+|Page on Mobile App|Health Check-up tool|
+|Purpose|Serves List of Articles pinned to each Health Checkup based on Language|
 |Query Parameters|Not applicable|
-|API URL|/api/pinned-contents/{langcode}/{type}:|
+|API URL|/api/pinned-contents/{langcode}/health_check_ups:|
 
-|API Name|Activities API|
+|API Name|Activities|
 | :- | :- |
-|Page on Mobile App|Activities Page|
+|Page on Mobile App|Game section|
 |Purpose|Serves Activity related information based on activity category, country, child age and language|
 |Query Parameters|pre-populated|
 |API URL|/api/activities/{langcode}: GET|
 
-|API Name|List Taxonomy Vocabularies|
-| :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
-|Purpose|Serves vocabularies list based on language [Category, Child Age, Child Growth, Child Gender, Parent Gender, Season, Growth Introductory, Growth Type, Standard Deviation,Growth Period|
-|Query Parameters|Not applicable|
-|API URL|/api/vocabularies/{langcode}: GET|
-
-|API Name|List Taxonomy Terms for Vocabulary|
-| :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
-|Purpose|Serves vocabularies term list based on language|
-|Query Parameters|Not applicable|
-|API URL|/api/taxonomies/{langcode}/{vocabulary}: GET|
-
 |API Name|Milestone Related Articles|
 | :- | :- |
-|Page on Mobile App|Related Article API|
-|Purpose|Serves List of Articles related to each content of the content type milestone based on Language|
+|Page on Mobile App|Development tool|
+|Purpose|Serves List of Articles related to each milestone based on Language|
 |Query Parameters|Not applicable|
 |API URL|/api/related-article-contents/{langcode}/{type}: GET|
 
-|API Name|Forcefull Update Check API|
+|API Name|Force Update Check|
 | :- | :- |
-|Page on Mobile App|Daily Messages Listing Page|
+|Page on Mobile App|Splash screen|
 |Purpose|Will provide information about whether the mobile has to forcefully update data.|
 |Query Parameters|Not applicable|
 |API URL|/api/check-update/{countryid}: GET|
 
-|API Name|FAQs Updated API|
+|API Name|FAQs Pinned Articles|
 | :- | :- |
-|Page on Mobile App|FAQ Listing Page|
+|Page on Mobile App|Chatbot|
 |Purpose|Serves updated related article content based on datetime|
 |Query Parameters|datetime|
 |API URL|/api/pinned-contents/{langcode}/faq: GET|
 
-|API Name|Deleted Content API|
+|API Name|Deleted Content|
 | :- | :- |
 |Purpose|Serves list of content changed from published to any other state content (article, faq, games, video article)|
 |Query Parameters|datetime|
 |API URL|/api/archive/{langcode}: GET|
 
-|API Name|Standard Deviation JSON API|
+|API Name|Standard Deviation|
 | :- | :- |
-|Purpose|Serves child growth content based on good text, warning small height text, etc|
+|Purpose|Serves child growth content for different height and weight scenarios based on Child Age|
 |Query Parameters|Not applicable|
-|API URL|/api/archive/{langcode}: GET|
+|API URL|/api/standard_deviation/{langcode}: GET|
