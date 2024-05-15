@@ -24,7 +24,7 @@ Headless architecture is implemented in which Drupal serves as the backend conte
 #### <a name="_519y1a6nx2jx"></a>Tech stack
 Technology stack and versions used to build the application.
 
-|**Drupal Content Management System (9.5.10)**|
+|**Drupal Content Management System (10.1.5)**|
 | :- |
 |<p>**Acquia cloud** </p><p>Cloud Platform is a Drupal-tuned application lifecycle management suite with a complete infrastructure to support Drupal deployment workflow processes from development and staging through to production.</p>|
 |<p>**CDN**</p><p>Integrated CMS with CDN the APIs and static assets to be cached in the CDN.</p><p>This API, which provides JSON-formatted content, is comparable to an RSS feed in that it is accessible to the general public.  As long as the content is open source and accessible to anyone, there is no risk in making API public. </p>|
