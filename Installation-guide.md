@@ -10,7 +10,7 @@ The CMS framework requires the following prerequisites:
    1) Latest Tool used : [wsl](https://docs.lando.dev/guides/setup-lando-on-windows-with-wsl-2.html)
 1) Composer v2.5.8
 1) Drush v10.6.2
-1) Drupal 9.5
+1) Drupal 10.1.2
 1) CKEDITOR library
 1) Minimum 500 MB empty space is required.
 
@@ -44,7 +44,7 @@ This section details the installation of the prerequisites.
 
    For example go to C:\xampp\htdocs and run below command in CMD: 
 
-   composer create-project drupal/recommended-project: 9.5.10 bebbo
+   composer create-project drupal/recommended-project: 10.1.2 bebbo
 
    Click ‘y’ to continue installation. 
 
