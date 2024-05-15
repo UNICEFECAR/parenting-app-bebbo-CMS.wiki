@@ -264,58 +264,58 @@ Requirements:
 |51|Custom REST API (pb\_custom\_rest\_api)|Custom|Contrib|Enabled| |
 |52|PB Custom Standard Deviation (pb\_custom\_standard\_deviation)|Custom|Contrib|Enabled| |
 |53| |**Core modules**| | | |
-|54|Automated Cron (automated\_cron)|Core|Core|Enabled|9\.5. 10|
-|55|HTTP Basic Authentication (basic\_auth)|Web services|Core|Enabled|9\.5. 10|
-|56|BigPipe (big\_pipe)|Core|Core|Enabled|9\.5. 10|
-|57|Block (block)|Core|Core|Enabled|9\.5. 10|
-|58|Custom Block (block\_content)|Core|Core|Enabled|9\.5. 10|
-|59|Breakpoint (breakpoint)|Core|Core|Enabled|9\.5. 10|
-|60|CKEditor (ckeditor)|Core|Core|Enabled|9\.5. 10|
-|61|Color (color)|Core|Core|Enabled|9\.5. 10|
-|62|Configuration Manager (config)|Core|Core|Enabled|9\.5. 10|
-|63|Configuration Translation (config\_translation)|Multilingual|Core|Enabled|9\.5. 10|
-|64|Content Moderation (content\_moderation)|Core|Core|Enabled|9\.5. 10|
-|65|Content Translation (content\_translation)|Multilingual|Core|Enabled|9\.5. 10|
-|66|Contextual Links (contextual)|Core|Core|Enabled|9\.5. 10|
-|67|Datetime (datetime)|Field types|Core|Enabled|9\.5. 10|
-|68|Database Logging (dblog)|Core|Core|Enabled|9\.5. 10|
-|69|Internal Dynamic Page Cache (dynamic\_page\_cache)|Core|Core|Enabled|9\.5. 10|
-|70|Text Editor (editor)|Core|Core|Enabled|9\.5. 10|
-|71|Field (field)|Core|Core|Enabled|9\.5. 10|
-|72|Field UI (field\_ui)|Core|Core|Enabled|9\.5. 10|
-|73|File (file)|Field types|Core|Enabled|9\.5. 10|
-|74|Filter (filter)|Core|Core|Enabled|9\.5. 10|
-|75|Help (help)|Core|Core|Enabled|9\.5. 10|
-|76|Image (image)|Field types|Core|Enabled|9\.5. 10|
-|77|Language (language)|Multilingual|Core|Enabled|9\.5. 10|
-|78|Link (link)|Field types|Core|Enabled|9\.5. 10|
-|79|Interface Translation (locale)|Multilingual|Core|Enabled|9\.5. 10|
-|80|Media (media)|Core|Core|Enabled|9\.5. 10|
-|81|Media Library (media\_library)|Core|Core|Enabled|9\.5. 10|
-|82|Custom Menu Links (menu\_link\_content)|Core|Core|Enabled|9\.5. 10|
-|83|Menu UI (menu\_ui)|Core|Core|Enabled|9\.5. 10|
-|84|Migrate (migrate)|Migration|Core|Enabled|9\.5. 10|
-|85|Migrate Drupal (migrate\_drupal)|Migration|Core|Enabled|9\.5. 10|
-|86|Node (node)|Core|Core|Enabled|9\.5. 10|
-|87|Options (options)|Field types|Core|Enabled|9\.5. 10|
-|88|Internal Page Cache (page\_cache)|Core|Core|Enabled|9\.5. 10|
-|89|Path (path)|Core|Core|Enabled|9\.5. 10|
-|90|Path alias (path\_alias)|Core|Core|Enabled|9\.5. 10|
-|91|Quick Edit (quickedit)|Core|Core|Enabled|9\.5. 10|
-|92|RDF (rdf)|Core|Core|Enabled|9\.5. 10|
-|93|RESTful Web Services (rest)|Web services|Core|Enabled|9\.5. 10|
-|94|Search (search)|Core|Core|Enabled|9\.5. 10|
-|95|Serialization (serialization)|Web services|Core|Enabled|9\.5. 10|
-|96|Shortcut (shortcut)|Core|Core|Enabled|9\.5. 10|
-|97|System (system)|Core|Core|Enabled|9\.5. 10|
-|98|Taxonomy (taxonomy)|Core|Core|Enabled|9\.5. 10|
-|99|Text (text)|Field types|Core|Enabled|9\.5. 10|
-|100|Toolbar (toolbar)|Core|Core|Enabled|9\.5. 10|
-|101|Tour (tour)|Core|Core|Enabled|9\.5. 10|
-|102|User (user)|Core|Core|Enabled|9\.5. 10|
-|103|Views (views)|Core|Core|Enabled|9\.5. 10|
-|104|Views UI (views\_ui)|Core|Core|Enabled|9\.5. 10|
-|105|Workflows (workflows)|Core|Core|Enabled|9\.5. 10|
+|54|Automated Cron (automated\_cron)|Core|Core|Enabled|10\.1.5|
+|55|HTTP Basic Authentication (basic\_auth)|Web services|Core|Enabled|10\.1.5|
+|56|BigPipe (big\_pipe)|Core|Core|Enabled|10\.1.5|
+|57|Block (block)|Core|Core|Enabled|10\.1.5|
+|58|Custom Block (block\_content)|Core|Core|Enabled|10\.1.5|
+|59|Breakpoint (breakpoint)|Core|Core|Enabled|10\.1.5|
+|60|CKEditor (ckeditor)|Core|Core|Enabled|10\.1.5|
+|61|Color (color)|Core|Core|Enabled|10\.1.5|
+|62|Configuration Manager (config)|Core|Core|Enabled|10\.1.5|
+|63|Configuration Translation (config\_translation)|Multilingual|Core|Enabled|10\.1.5|
+|64|Content Moderation (content\_moderation)|Core|Core|Enabled|10\.1.5|
+|65|Content Translation (content\_translation)|Multilingual|Core|Enabled|10\.1.5|
+|66|Contextual Links (contextual)|Core|Core|Enabled|10\.1.5|
+|67|Datetime (datetime)|Field types|Core|Enabled|10\.1.5|
+|68|Database Logging (dblog)|Core|Core|Enabled|10\.1.5|
+|69|Internal Dynamic Page Cache (dynamic\_page\_cache)|Core|Core|Enabled|10\.1.5|
+|70|Text Editor (editor)|Core|Core|Enabled|10\.1.5|
+|71|Field (field)|Core|Core|Enabled|10\.1.5|
+|72|Field UI (field\_ui)|Core|Core|Enabled|10\.1.5|
+|73|File (file)|Field types|Core|Enabled|10\.1.5|
+|74|Filter (filter)|Core|Core|Enabled|10\.1.5|
+|75|Help (help)|Core|Core|Enabled|10\.1.5|
+|76|Image (image)|Field types|Core|Enabled|10\.1.5|
+|77|Language (language)|Multilingual|Core|Enabled|10\.1.5|
+|78|Link (link)|Field types|Core|Enabled|10\.1.5|
+|79|Interface Translation (locale)|Multilingual|Core|Enabled|10\.1.5|
+|80|Media (media)|Core|Core|Enabled|10\.1.5|
+|81|Media Library (media\_library)|Core|Core|Enabled|10\.1.5|
+|82|Custom Menu Links (menu\_link\_content)|Core|Core|Enabled|10\.1.5|
+|83|Menu UI (menu\_ui)|Core|Core|Enabled|10\.1.5|
+|84|Migrate (migrate)|Migration|Core|Enabled|10\.1.5|
+|85|Migrate Drupal (migrate\_drupal)|Migration|Core|Enabled|10\.1.5|
+|86|Node (node)|Core|Core|Enabled|10\.1.5|
+|87|Options (options)|Field types|Core|Enabled|10\.1.5|
+|88|Internal Page Cache (page\_cache)|Core|Core|Enabled|10\.1.5|
+|89|Path (path)|Core|Core|Enabled|10\.1.5|
+|90|Path alias (path\_alias)|Core|Core|Enabled|10\.1.5|
+|91|Quick Edit (quickedit)|Core|Core|Enabled|10\.1.5|
+|92|RDF (rdf)|Core|Core|Enabled|10\.1.5|
+|93|RESTful Web Services (rest)|Web services|Core|Enabled|10\.1.5|
+|94|Search (search)|Core|Core|Enabled|10\.1.5|
+|95|Serialization (serialization)|Web services|Core|Enabled|10\.1.5|
+|96|Shortcut (shortcut)|Core|Core|Enabled|10\.1.5|
+|97|System (system)|Core|Core|Enabled|10\.1.5|
+|98|Taxonomy (taxonomy)|Core|Core|Enabled|10\.1.5|
+|99|Text (text)|Field types|Core|Enabled|10\.1.5|
+|100|Toolbar (toolbar)|Core|Core|Enabled|10\.1.5|
+|101|Tour (tour)|Core|Core|Enabled|10\.1.5|
+|102|User (user)|Core|Core|Enabled|10\.1.5|
+|103|Views (views)|Core|Core|Enabled|10\.1.5|
+|104|Views UI (views\_ui)|Core|Core|Enabled|10\.1.5|
+|105|Workflows (workflows)|Core|Core|Enabled|10\.1.5|
 
 The below section lists custom modules used in the project and the purpose:
 
