@@ -1,7 +1,9 @@
-#### <a name="_30j0zll"></a>Objective
+### <a name="_30j0zll"></a>Objective
 This document details the installation of the Bebbo CMS framework in a new environment. It is a semi-automated process, where components and features will be included in the package by default and content/data has to be added manually through the Drupal interfaces.
-#### <a name="_1fob9te"></a>Prerequisites
-### Pre-requisites
+
+
+### <a name="_1fob9te"></a>Prerequisites
+
 Before installing the Bebbo CMS application, ensure that you have the following software installed on your development machine:
 
 - **DDEV with PHP 8.3 runtime**: The recommended local environment is [DDEV](https://docs.ddev.com/en/stable/) running PHP 8.3. Install DDEV following the official instructions for your platform, making sure PHP 8.3 is selected in `.ddev/config.yaml` (or via `ddev config global --php-version 8.3`).
@@ -11,6 +13,7 @@ Before installing the Bebbo CMS application, ensure that you have the following 
 - **Composer**: [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx). If you skip the global install, run Composer via `php composer.phar`.
 - **Drush** (CLI helper): `composer global require drush/drush`.
 - **Git**: Required to clone this repository.
+
 
 ### Configuration
 After installing all the pre-requisites, follow the steps below to set up the Bebbo CMS:
@@ -45,6 +48,7 @@ git config --global core.longpaths true
    ```
    ddev logs
    ```
+
 
 ### Run the Application
 Launch the application in your browser to verify everything is set up correctly.
