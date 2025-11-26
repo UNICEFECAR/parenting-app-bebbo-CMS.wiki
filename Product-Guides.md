@@ -100,6 +100,8 @@ Country and Language definition
 
 Country admins/Country Editors/SME must have access to their own master languages - because they need to be able to view the content in the master language even before it is published. Also they need to be able to access the associated translation jobs.
 
+8. The languages checked under "Language Visibility in Mobile App" option are only available in mobile apps via API unchecked languages are still available in the CMS and editors can access them.
+
 8. In the “Country Content” listing page, the content with “Albanian” language and “Albania - Albanian” will get listed.
    For an Albanian country role users the “country content” listing will have content from the languages below: master language: Albanian and  country language : Albania - Albanian. They can translate the content from Albanian master language to Albania-Albanian language. They can not edit the Master language Albanian
 
@@ -402,6 +404,8 @@ This module helps to manage source and data migration mapping.
 Expose the force API table as REST API.
 ###### <a name="_7s08qwn1gkz2"></a>Pb\_custom\_standard\_deviation
 Expose the Standard Deviation API. As there are multiple validation, created a separate module.
+###### language_visibility_control
+Add a ` Language Visibility in Mobile App ` option in the group settings to select the languages which are checked in the group languages dynamically.
 ##### <a name="_4p6ed1vj8dsg"></a>Contributed module
 List of contributed module used in application.
 
