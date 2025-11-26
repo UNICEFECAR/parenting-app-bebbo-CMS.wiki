@@ -137,6 +137,19 @@ Summary
 1. Country role users cannot make changes to Master language content
 1. Country users requesting for any memsource translation to global admin will be offline and outside of the system.
 
+##### Image Optimization
+The CMS implements a comprehensive image optimization pipeline to ensure optimal performance and quality for media assets delivered to mobile applications and web interfaces.
+
+**End-to-End Image Process Lifecycle in Drupal**
+
+|Stage|Responsible Tool|Action|
+| :- | :- | :- |
+|1. File Upload|Drupal Media / File API|User uploads original file|
+|2. Trigger Image Style|Drupal Image Style|When an image style URL is requested, Drupal checks if the derivative exists|
+|3. Image Processing|ImageMagick Toolkit|Reduces the quality by 85% and maintaining the colorspace of sRGB|
+|4. Optimization Pipeline|ImageAPI Optimize + Binaries|Runs jpegtran (for JPEG) or pngcrush (for PNG) → removes metadata, optimizes losslessly|
+|5. WebP Conversion|webp|Generates .webp variant for next-gen format|
+
 #### <a name="_yd57pn65yrh"></a>Use cases for designers 
 Website Application Link -  <https://www.bebbo.app/>
 
@@ -389,13 +402,19 @@ Created a custom to extend functionality
    Implemented Hook pre-execute To change the views job list column node id from varchar to numeric.
 
 ###### <a name="_zf676jgzz9kv"></a>Pb\_custom\_form
-- This module provides Configuration pages for admin functionality Force Update API Check, Mobile Javascript management and to Administer Bebbo
+- This module provides Configuration pages for admin functionality Force Update API Check, Mobile Javascript management, Redirect Management and to Administer Bebbo.
 
 - Forcefull Update Check API is for the App to check Country based data validity for reissuing a force update
 
 - Mobile Javascript management configuration provides an interface to manage the    Javascript that is loaded on ‘share’ url
 
 - The Administer Bebbo provides an interface to manage Master Languages. The Configuration  assists in triggering emails for Master Languages.
+
+- Redirect Management provides an interface to configure language-specific redirects and landing pages that bypass redirects. This allows administrators to:
+  - Configure redirect URLs for different language codes
+  - Define landing pages that should bypass language-based redirects
+  - Manage multiple language redirects with validation for language codes and URLs
+
 ###### <a name="_xvjif962ih46"></a>Custom\_serialization
 This module is for using Serialization for API rendering. The module also supports API formatting, Removed tags and URL changes for embedded images and cover image. 
 ###### <a name="_z79niutw8s5e"></a>Pb\_custom\_migrate
