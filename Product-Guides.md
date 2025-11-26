@@ -138,7 +138,7 @@ Summary
 1. Country users requesting for any memsource translation to global admin will be offline and outside of the system.
 
 ##### Image Optimization
-The CMS implements a comprehensive image optimization pipeline to ensure optimal performance and quality for media assets delivered to mobile applications and web interfaces.
+There is a comprehensive image optimization pipeline to ensure optimal performance and quality for media assets delivered to mobile applications and web interfaces.
 
 **End-to-End Image Process Lifecycle in Drupal**
 
