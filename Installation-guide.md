@@ -6,12 +6,11 @@ This document details the installation of the Bebbo CMS framework in a new envir
 
 Before installing the Bebbo CMS application, ensure that you have the following software installed on your development machine:
 
-- **DDEV with PHP 8.3 runtime**: The recommended local environment is [DDEV](https://docs.ddev.com/en/stable/) running PHP 8.3. Install DDEV following the official instructions for your platform, making sure PHP 8.3 is selected in `.ddev/config.yaml` (or via `ddev config global --php-version 8.3`).
+- **DDEV with PHP 8.4 runtime**: The recommended local environment is [DDEV](https://docs.ddev.com/en/stable/). The project's committed `.ddev/config.yaml` already selects PHP 8.4, Apache-FPM and MariaDB 10.11 — no manual PHP configuration is needed.
   - **Windows**: Requires Windows 10/11 Pro, [WSL2](https://learn.microsoft.com/windows/wsl/install), [Docker Desktop](https://www.docker.com/products/docker-desktop/), [mkcert](https://github.com/FiloSottile/mkcert) and the [DDEV Windows prerequisites](https://docs.ddev.com/en/stable/users/install/ddev-installation/#windows). Install mkcert via Chocolatey (`choco install mkcert`) and trust certificates with `mkcert -install`.
   - **macOS**: Install [Homebrew](https://brew.sh/), [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or [Colima](https://docs.ddev.com/en/stable/users/install/docker-installation/#colima) on Apple Silicon), and mkcert (`brew install mkcert nss && mkcert -install`). Follow the [macOS DDEV guide](https://docs.ddev.com/en/stable/users/install/ddev-installation/#macos).
   - **Linux (Ubuntu/Debian)**: Install Docker Engine, Docker Compose, mkcert, and inotify tools per the [Linux setup guide](https://docs.ddev.com/en/stable/users/install/ddev-installation/#linux). For Ubuntu you can run `sudo apt install mkcert libnss3-tools` and then `mkcert -install`. Ensure your user is added to the `docker` group.
-- **Composer**: [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx). If you skip the global install, run Composer via `php composer.phar`.
-- **Drush** (CLI helper): `composer global require drush/drush`.
+- **Composer**: [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx). Inside DDEV you can always use `ddev composer`, so a host install is optional.
 - **Git**: Required to clone this repository.
 
 
@@ -35,7 +34,7 @@ git config --global core.longpaths true
    ```
    ddev composer install
    ```
-4. Download the database from the Acquia server and import it locally. If you don’t have access to Acquia, you can download the dump database [here](https://drive.google.com/file/d/1SuBFYpNYARkHceyPoiLBWaa7zBAZfYsz/view).
+4. Download the database from the Acquia server and import it locally. If you don't have access to Acquia, you can download the dump database [here](https://drive.google.com/file/d/1SuBFYpNYARkHceyPoiLBWaa7zBAZfYsz/view).
    ```
    ddev import-db --src=/path/to/bebbo.sql.gz
    ```
@@ -49,6 +48,14 @@ git config --global core.longpaths true
    ddev logs
    ```
 
+### Multisite note
+
+Bebbo is a Drupal **multisite**: one codebase serves the default site plus six country sites (Bangladesh, Turkey, Ecuador, PK, Pacific Islands, Zimbabwe), each with its own database and local domain (for example `bangla.bebbo.app.ddev.site`). Per-site Drush commands use the committed aliases, e.g.:
+```
+ddev drush @ddev.bebbo status
+ddev drush @ddev.bangladesh cr
+```
+The full site/alias map and per-site operational procedures are in [`docs/RUNBOOK.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/RUNBOOK.md); environment details are in [`docs/ENVIRONMENTS.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/ENVIRONMENTS.md).
 
 ### Run the Application
 Launch the application in your browser to verify everything is set up correctly.
@@ -58,7 +65,8 @@ Launch the application in your browser to verify everything is set up correctly.
 
 ### Local Configuration Management
 
-All configuration synchronization is managed locally using Drush commands.
+All configuration synchronization is managed locally using Drush commands. Shared configuration lives in `config/sync/`; per-site overrides live in per-site folders (`config/bebbo/`, `config/bangla/`, …) managed by Config Split — see [`docs/CONFIGURATION.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/CONFIGURATION.md).
+
 #### Check Pending Configuration Changes
 Shows differences between the active configuration (database) and the configuration files in the sync directory.
 ```
@@ -67,7 +75,7 @@ ddev drush config:status
 
 #### Import Configuration (YAML → Database)
 
-Use this when you need to apply configuration from config/default into your local database:
+Use this when you need to apply configuration from `config/sync` into your local database:
 ```
 ddev drush cim -y
 ddev drush cr

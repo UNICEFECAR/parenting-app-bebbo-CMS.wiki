@@ -4,13 +4,10 @@ The diagram below explains the architecture in detail.
 
 ![Aspose Words 85079702-9e20-482d-b7a1-ad07c6feeb12 025](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/assets/24420943/b9bc9f5f-d486-4461-86e0-3689fab48ea6)
 
-- From a governance perspective all the countries are hosted in a single environment; Drupal uses Group module to separate the country specific content
-
-- The code base and database are shared.
-
-- The APIs are open and accessible from a single domain URL
-
-- Using an endpoint from the Drupal website that provides data in HTTP/JSON forms, make it easy to share .
+- The CMS is a **Drupal multisite**: seven sites (a default site plus six country sites — Bangladesh, Turkey, Ecuador, PK, Pacific Islands, Zimbabwe) share a single codebase, each with its own database and domain.
+- Per-site configuration is managed with **Config Split**: a shared configuration base (`config/sync/`) plus per-site override folders.
+- Within a site, Drupal's **Group** module separates country-specific content and editorial access.
+- The content APIs are served from each site's own domain. The V1 APIs (`/api/*`) are public read-only; the V2 APIs (`/v2/api/*`) support device-based JWT protection.
 
 #### <a name="_hvwqiasrn2f"></a>Headless architecture
 
@@ -24,10 +21,12 @@ Headless architecture is implemented in which Drupal serves as the backend conte
 #### <a name="_519y1a6nx2jx"></a>Tech stack
 Technology stack and versions used to build the application.
 
-|**Drupal Content Management System (10.1.5)**|
+|**Drupal Content Management System (11.3.x)**|
 | :- |
-|<p>**Acquia cloud** </p><p>Cloud Platform is a Drupal-tuned application lifecycle management suite with a complete infrastructure to support Drupal deployment workflow processes from development and staging through to production.</p>|
-|<p>**CDN**</p><p>Integrated CMS with CDN the APIs and static assets to be cached in the CDN.</p><p>This API, which provides JSON-formatted content, is comparable to an RSS feed in that it is accessible to the general public.  As long as the content is open source and accessible to anyone, there is no risk in making API public. </p>|
-|<p>**Git version control**</p><p></p><p>Git version control will be used on the application code, and all commits will be preserved in a special repository that other UNICEF members can access. </p>|
-|**MySQL 5.7**  |
-|**PHP 8.1**|
+|<p>**Acquia Cloud**</p><p>Cloud Platform is a Drupal-tuned application lifecycle management suite with a complete infrastructure to support Drupal deployment workflow processes from development and staging through to production.</p>|
+|<p>**CDN**</p><p>Integrated CMS with CDN the APIs and static assets to be cached in the CDN.</p><p>The V1 API, which provides JSON-formatted content, is comparable to an RSS feed in that it is accessible to the general public. As long as the content is open source and accessible to anyone, there is no risk in making the API public. The V2 API adds device attestation and JWT-based access.</p>|
+|<p>**Git version control**</p><p>Git version control is used on the application code, and all commits are preserved in a repository that other UNICEF members can access. CI runs on GitHub Actions; deployment targets Acquia Cloud.</p>|
+|**MariaDB 10.11 (local DDEV) / Acquia Cloud database (hosted)**|
+|**PHP 8.4**|
+
+Full architecture reference: [`docs/ARCHITECTURE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/ARCHITECTURE.md).

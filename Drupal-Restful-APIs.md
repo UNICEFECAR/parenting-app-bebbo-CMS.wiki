@@ -1,19 +1,20 @@
 Web Services allow other applications to read and update information on your site via the Web. REST is one of a number of different ways of making Web Services available on your site. In contrast to other techniques such as SOAP or XML-RPC, REST encourages developers to rely on HTTP methods (such as GET and POST) to operate on resources (data managed by Drupal).
 ##### <a name="_3g414f2hiomo"></a>Features
-Drupal Serialization module to provide a customizable, extensible RESTful API of data managed by Drupal. It allows you to interact with any content entity (nodes, users, comments etc.) or Drupal config entity (vocabularies, user roles etc.) and watchdog database log entries.
+The content APIs are built as **Drupal Views REST exports** with custom serializer styles (`bebbo_v1_serializer` for V1, `bebbo_serializer` for V2) that shape each endpoint's JSON envelope and resolve media, taxonomy and translations efficiently.
 
-- modules can expose additional resources
-- supports GET/POST/PATCH/DELETE
-- integrates with Drupal's role-based authentication system automatically: one permission per resource (and per verb)
-- modules can add authentication mechanisms, these can then be applied to any of the resources
-- modules can add more serialization formats — see the Serialization module.
+- Data is available via RESTful API in JSON format (read only)
+- APIs are cacheable at the CDN
+- **Two API surfaces exist:**
+  - **V1 — `/api/*`**: public, read-only; preserves the original mobile-app JSON contract.
+  - **V2 — `/v2/api/*`**: same content model plus additional endpoints (course, quiz, guide, weekly-overview), engagement counts and ETag/304 support; can be protected with device attestation + JWT (see below).
+
+##### Authentication (V2)
+
+The `bebbo_api_security` module issues JWTs to genuine app installations via Google Play Integrity, Apple App Attest, or a challenge–response flow for sideloaded builds (`/api/security/*` endpoints). When enforcement is enabled, `/v2/api/*` requests require an `Authorization: Bearer` token. Full details: [`docs/API_SECURITY.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/API_SECURITY.md).
+
 ##### <a name="_ddxl8swadt53"></a>APIs
-Following are the key considerations while building the APIs.
 
-1. Data will be available via RESTful API in JSON format (read only)
-1. API provides read-only data access.
-1. APIs are cached in the CDN
-1. API Urls were constructed leveraging default views/rest API and Serialisation module.
+The table below lists the V1 endpoints consumed by the mobile app. Most have a `/v2/api/...` equivalent. The complete, field-level reference for both surfaces — envelopes, query parameters, datatypes and per-endpoint examples — is [`docs/API_REFERENCE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/API_REFERENCE.md).
 
 |API Name|Sponsor|
 | :- | :- |
@@ -48,7 +49,7 @@ Following are the key considerations while building the APIs.
 |Page on Mobile App|Chatbot|
 |Purpose|Serves categorised list of FAQs based on Language|
 |Query Parameters|datetime|
-|API URL|/api/faqs{langcode}: GET|
+|API URL|/api/faqs/{langcode}: GET|
 
 |API Name|Child Growth (Disabled)|
 | :- | :- |
@@ -182,3 +183,14 @@ Following are the key considerations while building the APIs.
 |Purpose|Serves child growth content for different height and weight scenarios based on Child Age|
 |Query Parameters|Not applicable|
 |API URL|/api/standard_deviation/{langcode}: GET|
+
+##### V2-only endpoints
+
+In addition to the V2 equivalents of the endpoints above, the V2 surface serves:
+
+|API URL|Purpose|
+| :- | :- |
+|/v2/api/course/{langcode}: GET|Course content with engagement counts|
+|/v2/api/quiz/{langcode}: GET|Quiz content|
+|/v2/api/guide/{langcode}: GET|Guide content|
+|/v2/api/weekly-overview/{langcode}: GET|Weekly overview content|
