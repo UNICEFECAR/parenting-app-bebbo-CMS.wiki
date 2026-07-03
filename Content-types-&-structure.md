@@ -6,14 +6,20 @@ List of content types
 1. Basic pages
 1. Child Development
 1. Child Growth
+1. Course
+1. Courses Module
 1. Daily Homescreen
 1. FAQ
 1. Games
+1. Guide
 1. Health Check-ups
 1. Linked Pages
 1. Milestone
+1. Pregnancy Weekly Overview
+1. Quiz
+1. Quiz Questions
 1. Vaccinations
-1. Video Article. 
+1. Video Article
 
 ##### <a name="_b8q0nq7qwmz3"></a>Article
 Articles grouped in thematic categories providing information and advice for parents.
@@ -81,6 +87,46 @@ Growth scenario corresponding to measures of weight and height/length in relatio
 |Mandatory Content|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
+##### Course
+Learning courses for service providers, parents and caregivers created by grouping course modules.
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Description|Long Text|Basic HTML Formatting|No|Yes|
+|Cover Image|Media Reference|Single|Yes|Yes|
+|Child Age|Entity Reference [Taxonomy]|Multiple Select|Yes|Yes|
+|Course Category|Entity Reference [Taxonomy]|Single Select|No|Yes|
+|Target Audience|Entity Reference [Taxonomy]|Single Select|No|Yes|
+|Modules|Entity Reference [Content: Courses Module]|Multiple Select|No|Yes|
+|Number of modules|Integer|Number|No|Yes|
+|Module numbering style|Select|Single Select|No|Yes|
+|Modules unlock after completing previous|Checkbox|Single|No|Yes|
+|Final assessment|Entity Reference [Content: Quiz]|Single Select|No|Yes|
+|Certificate|Media Reference|Single|No|Yes|
+|Course Duration|Integer|Number|No|Yes|
+|Course Expiry|Date|Date picker|No|Yes|
+|Course Link|Text|Free text|No|Yes|
+|Feedback required|Checkbox|Single|No|Yes|
+|Feedback question|Text|Free text|No|Yes|
+|Licensed Content|Checkbox|Single|No|No|
+|References and Comments|Long Text|Basic HTML Formatting|No|Yes|
+|Moderation State|Select|Single Select|Yes|Yes|
+
+##### Courses Module
+Modules created by grouping content (eg. articles, games, video articles) together.
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Module Title|Text|Free text|No|Yes|
+|Course Content|Entity Reference [Content]|Multiple Select|No|Yes|
+|Numbering style|Select|Single Select|No|No|
+|Optional module|Checkbox|Single|No|Yes|
+|Resource File (External)|Link|URL Link|No|Yes|
+|Resource File (Internal)|Media Reference|Single|No|Yes|
+|Moderation State|Select|Single Select|Yes|Yes|
+
 ##### <a name="_lpnlk58iv17"></a>Daily Homescreen
 Daily messages to parents featured on the homepage of the app
 
@@ -122,6 +168,19 @@ Play activities/games to stimulate child development, linked with development do
 |Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
+##### Guide
+Modules created for parents containing the most important age-period-specific content (eg. articles, games, health tools).
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Child Age|Entity Reference [Taxonomy]|Single Select|No|No|
+|Positive message to parents for this age period|Long Text|Basic HTML Formatting|No|Yes|
+|Related Articles|Entity Reference [Content]|Multiple Select|No|Yes|
+|Related Games|Entity Reference [Content]|Multiple Select|No|Yes|
+|Licensed Content|Checkbox|Single|No|No|
+|Moderation State|Select|Single Select|Yes|Yes|
+
 ##### <a name="_qfcdpvub1p21"></a>Health Check-ups – Age Periods
 Title and the age period of each health check-up     
 
@@ -162,6 +221,51 @@ Developmental milestones specific to child age periods
 |Mandatory Content|Checkbox|Single|No| |No|
 |Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
+
+##### Pregnancy Weekly Overview
+Information about child's size and relevant content for each week of pregnancy.
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Pregnancy week|Select|Single Select|No|Yes|
+|Fruit|Text|Free text|Yes|Yes|
+|Fruit Image|Media Reference|Single|Yes|Yes|
+|Featured Image 2|Media Reference|Single|No|Yes|
+|Average Height|Decimal|Number|No|Yes|
+|Average Weight|Decimal|Number|No|Yes|
+|Fun Fact|Text|Free text|No|Yes|
+|Related Articles|Entity Reference [Content]|Multiple Select|No|Yes|
+|Licensed Content|Checkbox|Single|No|No|
+|Moderation State|Select|Single Select|Yes|Yes|
+
+##### Quiz
+Create quizzes that appear throughout and at the end of courses.
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Quiz type|Select|Single Select|No|Yes|
+|Instructions|Long Text|Plain text|No|Yes|
+|Questions|Entity Reference [Content: Quiz Questions]|Inline entity form, multiple|No|Yes|
+|Number of Questions|Integer|Number|No|Yes|
+|Passing Score|Integer|Number|No|Yes|
+|Licensed Content|Checkbox|Single|No|No|
+|Moderation State|Select|Single Select|Yes|Yes|
+
+A quiz of type "Single question quiz" may contain only one question — the form blocks saving (and hides the add/duplicate controls) when more than one question is present.
+
+##### Quiz Questions
+Individual quiz questions with their answers. Authored only inline from a Quiz's **Questions** field; this type is hidden from the standalone content lists and dropdowns in the admin UI.
+
+|**Fields**|**Type**|**Usage**|**Required**|**Translate Field**|
+| :- | :- | :- | :- | :- |
+|Title|Text|Free text|Yes|Yes|
+|Question|Long Text|Plain text|No|Yes|
+|Question type|Select|Single Select|No|No|
+|Question image|Media Reference|Single|No|No|
+|Answers|Quiz Answer (custom field)|Multiple values|No|Yes|
+|Explanation|Long Text|Plain text|No|Yes|
 
 ##### <a name="_48d77g9jgi4c"></a>Vaccinations – Age Periods
 Name of each vaccine and period in which it is administered
