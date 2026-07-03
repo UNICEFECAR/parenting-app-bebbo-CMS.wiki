@@ -10,11 +10,11 @@ The content APIs are built as **Drupal Views REST exports** with custom serializ
 
 ##### Authentication (V2)
 
-The `bebbo_api_security` module issues JWTs to genuine app installations via Google Play Integrity, Apple App Attest, or a challenge–response flow for sideloaded builds (`/api/security/*` endpoints). When enforcement is enabled, `/v2/api/*` requests require an `Authorization: Bearer` token. Full details: [`docs/API_SECURITY.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/API_SECURITY.md).
+The `bebbo_api_security` module issues JWTs to genuine app installations via Google Play Integrity, Apple App Attest, or a challenge–response flow for sideloaded builds (`/api/security/*` endpoints). When enforcement is enabled, `/v2/api/*` requests require an `Authorization: Bearer` token. Full details: [`docs/API_SECURITY.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/API_SECURITY.md).
 
 ##### <a name="_ddxl8swadt53"></a>APIs
 
-The table below lists the V1 endpoints consumed by the mobile app. Most have a `/v2/api/...` equivalent. The complete, field-level reference for both surfaces — envelopes, query parameters, datatypes and per-endpoint examples — is [`docs/API_REFERENCE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/API_REFERENCE.md).
+The table below lists the V1 endpoints consumed by the mobile app. Most have a `/v2/api/...` equivalent. The complete, field-level reference for both surfaces — envelopes, query parameters, datatypes and per-endpoint examples — is [`docs/API_REFERENCE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/API_REFERENCE.md).
 
 |API Name|Sponsor|
 | :- | :- |

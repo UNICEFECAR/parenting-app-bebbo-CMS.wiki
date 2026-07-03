@@ -29,4 +29,4 @@ Technology stack and versions used to build the application.
 |**MariaDB 10.11 (local DDEV) / Acquia Cloud database (hosted)**|
 |**PHP 8.4**|
 
-Full architecture reference: [`docs/ARCHITECTURE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/ARCHITECTURE.md).
+Full architecture reference: [`docs/ARCHITECTURE.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/ARCHITECTURE.md).

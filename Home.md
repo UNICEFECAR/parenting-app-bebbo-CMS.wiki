@@ -13,4 +13,4 @@ Bebbo is a mobile app developed by UNICEF with an aim to guide parents throughou
 
 ## Detailed technical documentation
 
-The in-depth, always-current technical reference lives in the repository's [`docs/` directory](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/tree/main/docs) — architecture, configuration management, environments, custom modules, API reference, API security, CI/CD, dependencies, and the operational runbook. See the [README documentation index](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS#documentation) for the full list.
+The in-depth, always-current technical reference lives in the repository's [`docs/` directory](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/tree/develop/docs) — architecture, configuration management, environments, custom modules, API reference, API security, CI/CD, dependencies, and the operational runbook.

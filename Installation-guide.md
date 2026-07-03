@@ -55,7 +55,7 @@ Bebbo is a Drupal **multisite**: one codebase serves the default site plus six c
 ddev drush @ddev.bebbo status
 ddev drush @ddev.bangladesh cr
 ```
-The full site/alias map and per-site operational procedures are in [`docs/RUNBOOK.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/RUNBOOK.md); environment details are in [`docs/ENVIRONMENTS.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/ENVIRONMENTS.md).
+The full site/alias map and per-site operational procedures are in [`docs/RUNBOOK.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/RUNBOOK.md); environment details are in [`docs/ENVIRONMENTS.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/ENVIRONMENTS.md).
 
 ### Run the Application
 Launch the application in your browser to verify everything is set up correctly.
@@ -65,7 +65,7 @@ Launch the application in your browser to verify everything is set up correctly.
 
 ### Local Configuration Management
 
-All configuration synchronization is managed locally using Drush commands. Shared configuration lives in `config/sync/`; per-site overrides live in per-site folders (`config/bebbo/`, `config/bangla/`, …) managed by Config Split — see [`docs/CONFIGURATION.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/main/docs/CONFIGURATION.md).
+All configuration synchronization is managed locally using Drush commands. Shared configuration lives in `config/sync/`; per-site overrides live in per-site folders (`config/bebbo/`, `config/bangla/`, …) managed by Config Split — see [`docs/CONFIGURATION.md`](https://github.com/UNICEFECAR/parenting-app-bebbo-CMS/blob/develop/docs/CONFIGURATION.md).
 
 #### Check Pending Configuration Changes
 Shows differences between the active configuration (database) and the configuration files in the sync directory.
