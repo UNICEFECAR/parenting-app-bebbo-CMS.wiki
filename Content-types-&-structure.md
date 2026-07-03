@@ -43,6 +43,12 @@ Articles grouped in thematic categories providing information and advice for par
 |References and comments|Long Text|Basic HTML Formatting|Yes| |Yes|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Pre-Populated|Checkbox|Single|No| |Yes|
+|Subcategory|Entity Reference [Taxonomy]|Single Select|No| |No|
+|Type of Article|Entity Reference [Taxonomy]|Single Select|No| |No|
+|Target Audience|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Generic Content|Checkbox|Single|No| |No|
+|Do not feature|Checkbox|Single|No| |No|
+|Meta keywords|Long Text|Plain text|Yes| |Yes|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
 ##### <a name="_b7qq82eqrvtv"></a>Basic pages
@@ -54,6 +60,9 @@ Pages containing information like Terms and Conditions, About Us & Privacy Polic
 |Language|Select|Single Select|Yes|From Drupal core Language module|Yes|
 |Body|Long Text|Basic HTML Formatting|Yes| |Yes|
 |Mandatory Content|Checkbox|Single|No| |Yes|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
+|Meta tags|Metatag|SEO metadata|Yes| |Yes|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
 ##### <a name="_5o5m5iegvv0k"></a>Child Development – Age Periods
@@ -68,6 +77,13 @@ Features key development article for each age period
 |Pinned Video Article for Boy Baby|Entity Reference [Content]|Single Select|No|Required Field|Yes|
 |Pinned Video Article for Girl Baby|Entity Reference [Content]|Single Select|No|Required Field|Yes|
 |Milestone Instructions|Long Text|Basic HTML Formatting|Yes| |Yes|
+|Child Age (Activities)|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Home Message Before Start|Number|Decimal|No| |No|
+|Home Message Before End|Number|Decimal|No| |No|
+|Home Message After Start|Number|Decimal|No| |No|
+|Home Message After End|Number|Decimal|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
@@ -84,6 +100,8 @@ Growth scenario corresponding to measures of weight and height/length in relatio
 |Description|Long Text|Basic HTML Formatting|Yes| |Yes|
 |Pinned Articles|Entity Reference [Content]|Multiple Select|No|Required Field|No|
 |Pinned Video Articles|Entity reference| |No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
@@ -134,6 +152,9 @@ Daily messages to parents featured on the homepage of the app
 | :- | :- | :- | :- | :- | :- |
 |Message|Text|Free text|No|Required Field|Yes|
 |Language|Select|Single Select|Yes| |Yes|
+|Daily Home Screen Message Category|Entity Reference [Taxonomy]|Single Select|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 |Mandatory Content|Checkbox| | | |Yes|
 
@@ -148,6 +169,9 @@ Short responses to frequently asked questions featured in the Chatbot with links
 |Language|Select|Single Select|Yes|From Drupal core Language module|Yes|
 |Chatbot SubCategory|Entity Reference [Taxonomy]|Single Select|No|Required Field|No|
 |Related Article|Entity Reference [Taxonomy]|Multi Select|Yes| |Yes|
+|Child's Age|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
@@ -164,6 +188,8 @@ Play activities/games to stimulate child development, linked with development do
 |Cover Image|Media Reference|Single|Yes|Required Field|Yes|
 |Child Age|Entity Reference [Taxonomy]|Multiple Select|No|Required Field|No|
 |Pinned Milestone|Entity Reference [Content]|Multiple Select|No| |No|
+|Equipment|Checkbox|Single|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
@@ -192,6 +218,10 @@ Title and the age period of each health check-up
 |Age periods for vaccinations and health check-ups|Entity Reference [Taxonomy]|Single Select|No|Required Field|No|
 |Pinned Article|Entity Reference [Content]|Single Select|No| |No|
 |Pinned Video Article|Entity Reference [Content]|Single Select|No| |No|
+|Notification From|Integer|Number|No| |No|
+|Notification To|Integer|Number|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
 ##### <a name="_b0c6zjn9ppzx"></a>Linked Pages
@@ -204,6 +234,9 @@ Feature that allows running of short surveys with app users
 |Description|Long Text|Basic HTML Formatting|Yes| |Yes|
 |Type|Select|Single Select|Yes|Required Field|Yes|
 |Survey / Feedback Link|URL|URL Link|Yes|Required Field|Yes|
+|Licensed Content|Checkbox|Single|No| |No|
+|Mandatory Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
 
 ##### <a name="_qrndjw32zd6p"></a>Milestone
@@ -218,6 +251,7 @@ Developmental milestones specific to child age periods
 |Related Articles|Entity Reference [Content]            	|Multiple Select|No| |No|
 |Related Video Articles|Entity Reference [Content]|Multi Select|Yes| |Yes|
 |Related Activities|Entity Reference [Content]|Multi Select|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |Yes|
@@ -277,6 +311,13 @@ Name of each vaccine and period in which it is administered
 |Pinned Article|Entity Reference [Content]|Single Select|No| |No|
 |Pinned Video Article|Entity Reference [Content]|Single Select|No| |No|
 |Age periods for vaccinations and health check-ups|Entity Reference [Taxonomy]|Single Select|No|Required Field|No|
+|Related Articles|Entity Reference [Content]|Multiple Select|No| |No|
+|Notification From|Integer|Number|No| |No|
+|Notification To|Integer|Number|No| |No|
+|Vaccination Opens|Integer|Number|No| |No|
+|Vaccination Closes|Integer|Number|No| |No|
+|Licensed Content|Checkbox|Single|No| |No|
+|Pre Populated|Checkbox|Single|No| |No|
 |Moderation State|Select|Single Select|Yes| |No|
 |From old vaccination calendar|Boolean|Checkbox|Yes| |No|
 
@@ -301,4 +342,8 @@ Video articles grouped under 6 thematic categories and videos supporting milesto
 |References and comments|Long Text|Basic HTML Formatting|Yes| |Yes|
 |Mandatory Content|Checkbox|Single|No| |No|
 |Related Video Articles|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Seasons|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Target Audience|Entity Reference [Taxonomy]|Multiple Select|No| |No|
+|Generic Content|Checkbox|Single|No| |No|
+|Meta keywords|Long Text|Plain text|Yes| |Yes|
 |Moderation State|Select|Single Select|Yes| |Yes|

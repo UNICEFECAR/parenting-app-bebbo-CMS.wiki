@@ -6,13 +6,19 @@ The list of vocabulary names for the CMS is shown below.
 |**Fields**|**Type**|**Usage**|**Editable**|
 | :- | :- | :- | :- |
 |Name|Text|Free text|Yes|
+|Short Name|Text|Free text|Yes|
+|Days From|Text|Numeric|No|
+|Days To|Text|Numeric|No|
 |Health Check-up/Vaccination Open|Integer|Number|No|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_ryw4f5ywhrdr"></a>Category 
 
 |**Fields**|**Type**|**Usage**|
 | :- | :- | :- |
 |Title|Text|Free text|
+|Type of Article|Entity Reference [Taxonomy]|Single Select|
+|Unique Name|Text|Free text|
 ##### <a name="_uwceqgh4i3xa"></a>Chatbot Category
 Used in FAQ content type for the purpose of chatbot
 
@@ -50,6 +56,9 @@ Child's age as per the defined age periods
 |Days To|Text|Numeric|No|
 |Content to be downloaded for the age bracket|Entity Reference [Taxonomy]|Multiple Select|No|
 |Buffers days|Text|Numeric|No|
+|Weeks From|Text|Numeric|No|
+|Weeks To|Text|Numeric|No|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_4me3bug9v16l"></a>Child's Gender
 Child's gender - male, female
@@ -57,6 +66,7 @@ Child's gender - male, female
 |**Fields**|**Type**|**Usage**|**Editable**|
 | :- | :- | :- | :- |
 |Name|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_p9eftie7j7ac"></a>Daily Home Screen Message Category
 Daily messages for parents
@@ -83,6 +93,7 @@ Weight for height/length; Weight for age
 |**Fields**|**Type**|**Usage**|**Editable**|
 | :- | :- | :- | :- |
 |Title|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_lz4qgzm72rqm"></a>Keywords
 Distinct words/terms characteristic for a content of a given article
@@ -97,6 +108,7 @@ Gender of a parent or a caregiver using the app, tagging category
 |**Fields**|**Type**|**Usage**|**Editable**|
 | :- | :- | :- | :- |
 |Name|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_p8zbyekjyxkd"></a>Relationship to Child
 
@@ -104,6 +116,7 @@ Gender of a parent or a caregiver using the app, tagging category
 | :- | :- | :- | :- |
 |Name|Text|Free text|Yes|
 |Description|Text area|Multiple rows|Yes|
+|Unique Name|Text|Free text|No|
 
 ##### <a name="_7a7ecxrii0k"></a>Standard Deviation
 Standardized WHO Growth charts values with standard deviations
@@ -137,3 +150,44 @@ Type of support required to implement an Activity
 |**Fields**|**Type**|**Usage**|**Editable**|
 | :- | :- | :- | :- |
 |Name|Text|Free text|Yes|
+
+##### Course Category
+Categories for grouping learning Courses
+
+|**Fields**|**Type**|**Usage**|**Editable**|
+| :- | :- | :- | :- |
+|Name|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
+
+##### Target Audience
+Audience a Course or content item is intended for (eg. parents, caregivers, service providers)
+
+|**Fields**|**Type**|**Usage**|**Editable**|
+| :- | :- | :- | :- |
+|Name|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
+
+##### Type of Article
+Article typing used to classify Articles and Categories
+
+|**Fields**|**Type**|**Usage**|**Editable**|
+| :- | :- | :- | :- |
+|Name|Text|Free text|Yes|
+
+##### Subcategory
+Second-level categorisation of Articles under a Category, scoped by child age
+
+|**Fields**|**Type**|**Usage**|**Editable**|
+| :- | :- | :- | :- |
+|Name|Text|Free text|Yes|
+|Category|Entity Reference [Taxonomy]|Single Select|No|
+|Child's Age|Entity Reference [Taxonomy]|Multiple Select|No|
+|Unique Name|Text|Free text|No|
+
+##### Strings
+App interface strings managed as taxonomy terms for translation
+
+|**Fields**|**Type**|**Usage**|**Editable**|
+| :- | :- | :- | :- |
+|Name|Text|Free text|Yes|
+|Unique Name|Text|Free text|No|
