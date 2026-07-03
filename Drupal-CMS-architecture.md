@@ -8,6 +8,7 @@ The diagram below explains the architecture in detail.
 - Per-site configuration is managed with **Config Split**: a shared configuration base (`config/sync/`) plus per-site override folders.
 - Within a site, Drupal's **Group** module separates country-specific content and editorial access.
 - The content APIs are served from each site's own domain. The V1 APIs (`/api/*`) are public read-only; the V2 APIs (`/v2/api/*`) support device-based JWT protection.
+- Content moves between environments and sites with **Entity Share**: sites pull published content from production/staging over authenticated channels defined in shared configuration.
 
 #### <a name="_hvwqiasrn2f"></a>Headless architecture
 

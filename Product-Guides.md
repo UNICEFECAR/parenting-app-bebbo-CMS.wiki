@@ -4,7 +4,7 @@ The Workflows describe how a piece of content moves from creation to the publish
 
 ● The CMS provides the country users a Content Workflow that ensures that content is reviewed by specific roles in the system, through a specific process before it is published.
 
-● The key country users who participate in the workflow are: Editors, SMEs, Senior Editors
+● The key country users who participate in the workflow are: Editors, SMEs, Senior Editors and Translators
 
 ● Each of the roles have specific permissions & activities in the workflow
 
@@ -75,7 +75,25 @@ In your capacity as Editor, you can: Create new Content and Assign for Review to
 |Country Admin|<p>1\.       Login in to Bebbo system</p><p>2\.       View content belonging to all Countries in the Global Content tab</p><p>3\.       View content belonging to your Country in the Country Content tab</p><p>4\.       Assign Content to your Country</p><p>5\.       Manage the users in your Country - Creating new users, editing an existing user and blocking an existing user are some of the activities you can do to Manage users.</p><p>6\.       When change state to Archive need to update revision log message as it is mandatory</p>|
 |Senior Editor|<p>1\.       Login in to Bebbo system</p><p>2\.       View content belonging to all Countries in the Global Content tab</p><p>3\.       View content belonging to your Country in the Country Content tab</p><p>4\.       Proofread the translation that is received from Memsource</p><p>5\.       Assign Content to your Country</p><p>6\.       Create new Content and Assign for Review to SME or Publish the same or Edit existing content [same as what the Editor can do]</p><p>7\.       Review content submitted by the Editors or SME and then either Publish the same or send it back for correction.</p><p>8\.       As Senior Editor: Can change the state from Published content to Archive</p><p>9\.       When change state to Archive need to update revision log message as it is mandatory</p>|
 |SME (Subject Matter Expert)|<p>1\.       Login in to Bebbo system</p><p>2\.       View content belonging to all Countries in the Global Content tab</p><p>3\.       View content belonging to your Country in the Country Content tab</p><p>4\.       Proofread the translation that is received from Memsource</p><p>5\.       Assign Content to your Country</p><p>6\.       Review content posted by the Editors and Submit to the Senior Editor</p><p>7\.       When change state to Archive need to update revision log message as it is mandatory                  	</p>|
+|Translator|<p>1\.       Login in to Bebbo system</p><p>2\.       Accept translation jobs assigned through the Translation Management (TMGMT) local workflow</p><p>3\.       Translate content of every content type (articles, video articles, courses, course modules, guides, quizzes, pregnancy weekly overviews, etc.)</p><p>4\.       Translate taxonomy terms (all vocabularies except Age periods for vaccinations and health check-ups, and Type of Article)</p><p>5\.       Translate document media and interface strings</p><p>6\.       Create media items needed while translating</p>|
 |Global Admin|<p>Global admin users can perform all the activities of country level users.</p><p>Beside the above the Global admin can also</p><p>1\.       How to navigate the Bebbo CMS</p><p>2\.       Dashboard</p><p>3\.       Onboard a Country</p><p>4\.       Offload a Country</p><p>5\.       View and Export Reports  </p><p>6\.       Manage Force Update</p><p>7\.       Configure Google Analytics Settings</p><p>8\.       Exclusive Content Features for Global Admin</p><p>a.       Manage Translations with Memsource</p><p>b.       Manage Taxonomies</p><p>c.       Create additional content types</p><p>d.       Country listing : all content</p><p>e.       Additional field level permissions </p><p>9\.       Create a ‘Global Country’ for managing Master Language</p>|
+
+##### Content Translation
+
+Content is translated through the **Translation Management (TMGMT)** module using one of the following providers, configured per environment:
+
+- **Machine translation providers**: DeepL, Google Translate, Microsoft Translator
+- **Memsource (Phrase) Cloud** — professional translation workflow
+- **AI Translate** — translation via the OpenAI provider directly from a content item's **Translate** tab, preserving HTML markup and translating image alt/title attributes (requires the OpenAI API key to be configured; see the repository README's Feature Setup section)
+- **Local translators** — users with the Translator role accept and complete translation jobs inside the CMS
+
+##### Bulk content import
+
+Editors with the appropriate permissions can bulk-import content, media, users and taxonomy terms from CSV files using the **Feeds** module. An import type exists for each target (articles, analytics data, homescreen messages, media, users, and one per vocabulary).
+
+##### Content syndication between environments
+
+The **Entity Share** module syndicates content between environments and sites: a site can pull published content (nodes, media, taxonomy terms) from the production or staging environment over authenticated channels. Channel definitions are shared configuration; credentials are set per environment.
 
 ##### <a name="_qktrfxgxlwmk"></a>Country Workflow 
 Country and Language definition
